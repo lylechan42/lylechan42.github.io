@@ -59,7 +59,7 @@ At first, that felt like losing the thread. We had set out to study general-purp
 
 Strictly as a control architecture, the RUA wave is less radical than it looks. Hierarchical stacks separating high-level reasoning, callable skills, and low-level control have been around for years, as have language-guided skill selection and code-as-policies. What is genuinely shifting is where robotic capability comes from, and when it is formed.
 
-**Watching our coding agent iterate, I kept thinking about Claude Code. Coding agents did not reshape software engineering by replacing compilers, libraries, or tests; they gave frontier models the ability to call existing tools, inspect failures, write specialized code, and iterate in a closed loop until something works. Nobody thinks a coding agent loses generality because it writes a task-specific script instead of solving every problem purely inside its weights.**
+Watching our coding agent iterate, I kept thinking about Claude Code. Coding agents did not reshape software engineering by replacing compilers, libraries, or tests; they gave frontier models the ability to call existing tools, inspect failures, write specialized code, and iterate in a closed loop until something works. Nobody thinks a coding agent loses generality because it writes a task-specific script instead of solving every problem purely inside its weights.
 
 Most discussions of embodied AI focus on building a *generalist robot*: a single model or policy that enters an unfamiliar environment and solves a new task out of the box.
 

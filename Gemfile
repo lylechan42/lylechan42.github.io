@@ -4,6 +4,9 @@ source "https://rubygems.org"
 
 gem "jekyll-theme-chirpy", "~> 6.0", ">= 6.0.1"
 
+# Liquid 4 requires bigdecimal when loading its standard filters on Ruby 3.4.
+gem "bigdecimal"
+
 group :test do
   gem "html-proofer", "~> 3.18"
 end
