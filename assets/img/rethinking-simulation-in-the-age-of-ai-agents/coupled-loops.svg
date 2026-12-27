@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 528" width="820" height="528" role="img">
+<title>Cold-start entry into two coupled feedback loops between simulation and real-world deployment</title>
+<g font-family="Inter, Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="820" height="528" rx="12" fill="#f7fafb"/>
+<rect x="190" y="20" width="440" height="56" rx="9" fill="#e7edf2"/>
+<text x="410" y="44" text-anchor="middle" font-size="16" font-weight="650" fill="#254862">Cold start · New task</text>
+<text x="410" y="65" text-anchor="middle" font-size="14" font-weight="450" fill="#42596c">Robot model + rough Real2Sim of the workspace</text>
+<line x1="410" y1="76" x2="410" y2="103" stroke="#254862" stroke-width="2"/>
+<path d="M0 0 L-8.5 4.8 L-8.5 -4.8 Z" transform="translate(410.0 108.0) rotate(90)" fill="#254862"/>
+<rect x="235" y="110" width="350" height="88" rx="10" fill="#dcf1ed"/>
+<text x="410" y="140" text-anchor="middle" font-size="18.5" font-weight="700" fill="#006d68">Simulation sandbox</text>
+<text x="410" y="164" text-anchor="middle" font-size="14.5" font-weight="450" fill="#42596c">Development agent explores failure modes,</text>
+<text x="410" y="184" text-anchor="middle" font-size="14.5" font-weight="450" fill="#42596c">iterates on solutions, and verifies candidates</text>
+<line x1="410" y1="198" x2="410" y2="408" stroke="#006d68" stroke-width="2.1"/>
+<path d="M0 0 L-8.5 4.8 L-8.5 -4.8 Z" transform="translate(410.0 414.0) rotate(90)" fill="#006d68"/>
+<rect x="334" y="282" width="152" height="48" rx="7" fill="#f7fafb"/>
+<text x="410" y="302" text-anchor="middle" font-size="14" font-weight="650" fill="#006d68">Deploy system</text>
+<text x="410" y="321" text-anchor="middle" font-size="12.5" font-weight="450" fill="#42596c">First trial, then updates</text>
+<rect x="24" y="242" width="304" height="128" rx="10" fill="#dcf1ed"/>
+<text x="176" y="274" text-anchor="middle" font-size="16.5" font-weight="700" fill="#006d68">Loop 1 · Improve the robot</text>
+<text x="176" y="302" text-anchor="middle" font-size="14" font-weight="450" fill="#42596c">Refine policies, skills &amp; perception</text>
+<text x="176" y="324" text-anchor="middle" font-size="14" font-weight="450" fill="#42596c">Add failure recovery &amp; runtime checks</text>
+<text x="176" y="346" text-anchor="middle" font-size="14" font-weight="450" fill="#42596c">Distill executable regression tests</text>
+<rect x="492" y="242" width="304" height="128" rx="10" fill="#fbe9df"/>
+<text x="644" y="274" text-anchor="middle" font-size="16.5" font-weight="700" fill="#a64824">Loop 2 · Calibrate simulation</text>
+<text x="644" y="302" text-anchor="middle" font-size="14" font-weight="450" fill="#42596c">Geometry &amp; contact dynamics</text>
+<text x="644" y="324" text-anchor="middle" font-size="14" font-weight="450" fill="#42596c">Sensors, controller tracking &amp; latency</text>
+<text x="644" y="346" text-anchor="middle" font-size="14" font-weight="450" fill="#42596c">Agent failure modes &amp; task evaluation</text>
+<rect x="235" y="416" width="350" height="88" rx="10" fill="#e7edf2"/>
+<text x="410" y="446" text-anchor="middle" font-size="18.5" font-weight="700" fill="#172f41">Real-world deployment</text>
+<text x="410" y="470" text-anchor="middle" font-size="14.5" font-weight="450" fill="#42596c">Controlled hardware trials generate</text>
+<text x="410" y="490" text-anchor="middle" font-size="14.5" font-weight="450" fill="#42596c">real-world data and failure evidence</text>
+<path d="M235 460 H176 V376" fill="none" stroke="#006d68" stroke-width="2" stroke-linejoin="round"/>
+<path d="M0 0 L-8.5 4.8 L-8.5 -4.8 Z" transform="translate(176.0 372.0) rotate(-90)" fill="#006d68"/>
+<text x="166" y="455" text-anchor="end" font-size="13" font-weight="600" fill="#006d68">Real data</text>
+<path d="M176 242 V154 H229" fill="none" stroke="#006d68" stroke-width="2" stroke-linejoin="round"/>
+<path d="M0 0 L-8.5 4.8 L-8.5 -4.8 Z" transform="translate(233.0 154.0) rotate(0)" fill="#006d68"/>
+<text x="166" y="159" text-anchor="end" font-size="13" font-weight="600" fill="#006d68">Next revision</text>
+<path d="M585 460 H644 V376" fill="none" stroke="#a64824" stroke-width="2" stroke-linejoin="round"/>
+<path d="M0 0 L-8.5 4.8 L-8.5 -4.8 Z" transform="translate(644.0 372.0) rotate(-90)" fill="#a64824"/>
+<text x="654" y="455" text-anchor="start" font-size="13" font-weight="600" fill="#a64824">Real data</text>
+<path d="M644 242 V154 H591" fill="none" stroke="#a64824" stroke-width="2" stroke-linejoin="round"/>
+<path d="M0 0 L-8.5 4.8 L-8.5 -4.8 Z" transform="translate(587.0 154.0) rotate(180)" fill="#a64824"/>
+<text x="654" y="159" text-anchor="start" font-size="13" font-weight="600" fill="#a64824">Sharper model</text>
+</g></svg>

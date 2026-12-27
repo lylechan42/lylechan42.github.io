@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 608" width="380" height="608" role="img">
+<title>Cold-start entry into two coupled feedback loops between simulation and real-world deployment</title>
+<defs>
+<marker id="a254862" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" refX="8" refY="4" orient="auto-start-reverse"><path d="M0 0 8 4 0 8Z" fill="#254862"/></marker>
+<marker id="a006d68" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" refX="8" refY="4" orient="auto-start-reverse"><path d="M0 0 8 4 0 8Z" fill="#006d68"/></marker>
+<marker id="aa64824" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" refX="8" refY="4" orient="auto-start-reverse"><path d="M0 0 8 4 0 8Z" fill="#a64824"/></marker>
+</defs>
+<g font-family="Inter, Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="380" height="608" rx="12" fill="#f7fafb"/>
+<rect x="34" y="14" width="312" height="80" rx="10" fill="#e7edf2"/>
+<text x="190" y="39" text-anchor="middle" font-size="18" font-weight="700" fill="#254862">Cold start · New task</text>
+<text x="190" y="61" text-anchor="middle" font-size="15" font-weight="400" fill="#42596c">Robot model + rough Real2Sim</text>
+<text x="190" y="81" text-anchor="middle" font-size="15" font-weight="400" fill="#42596c">of the workspace</text>
+<path d="M190 94V120" fill="none" stroke="#254862" stroke-width="2" stroke-linejoin="round" marker-end="url(#a254862)"/>
+<rect x="34" y="122" width="312" height="112" rx="10" fill="#dcf1ed"/>
+<text x="190" y="151" text-anchor="middle" font-size="19" font-weight="700" fill="#006d68">Simulation sandbox</text>
+<text x="190" y="175" text-anchor="middle" font-size="15" font-weight="400" fill="#42596c">Development agent explores failure</text>
+<text x="190" y="195" text-anchor="middle" font-size="15" font-weight="400" fill="#42596c">modes, iterates on solutions,</text>
+<text x="190" y="215" text-anchor="middle" font-size="15" font-weight="400" fill="#42596c">and verifies candidates</text>
+<path d="M190 234V296" fill="none" stroke="#006d68" stroke-width="2" stroke-linejoin="round" marker-end="url(#a006d68)"/>
+<text x="178" y="258" text-anchor="end" font-size="15" font-weight="700" fill="#006d68">Deploy system</text>
+<text x="178" y="278" text-anchor="end" font-size="14" font-weight="400" fill="#42596c">First trial, then updates</text>
+<rect x="34" y="298" width="312" height="90" rx="10" fill="#e7edf2"/>
+<text x="190" y="326" text-anchor="middle" font-size="19" font-weight="700" fill="#172f41">Real-world deployment</text>
+<text x="190" y="351" text-anchor="middle" font-size="15" font-weight="400" fill="#42596c">Controlled hardware trials generate</text>
+<text x="190" y="371" text-anchor="middle" font-size="15" font-weight="400" fill="#42596c">real-world data and failure evidence</text>
+<path d="M103 388V425" fill="none" stroke="#006d68" stroke-width="2" stroke-linejoin="round" marker-end="url(#a006d68)"/>
+<path d="M277 388V425" fill="none" stroke="#a64824" stroke-width="2" stroke-linejoin="round" marker-end="url(#aa64824)"/>
+<text x="90" y="411" text-anchor="end" font-size="14" font-weight="600" fill="#006d68">Real data</text>
+<text x="290" y="411" text-anchor="start" font-size="14" font-weight="600" fill="#a64824">Real data</text>
+<rect x="24" y="427" width="162" height="169" rx="10" fill="#dcf1ed"/>
+<text x="105" y="448" text-anchor="middle" font-size="12" font-weight="700" fill="#006d68">LOOP 1</text>
+<text x="105" y="468" text-anchor="middle" font-size="15" font-weight="700" fill="#006d68">Improve the robot</text>
+<text x="105" y="490" text-anchor="middle" font-size="14" font-weight="400" fill="#42596c">Refine policies, skills</text>
+<text x="105" y="506" text-anchor="middle" font-size="14" font-weight="400" fill="#42596c">and perception</text>
+<text x="105" y="527" text-anchor="middle" font-size="14" font-weight="400" fill="#42596c">Add failure recovery</text>
+<text x="105" y="543" text-anchor="middle" font-size="14" font-weight="400" fill="#42596c">and runtime checks</text>
+<text x="105" y="564" text-anchor="middle" font-size="14" font-weight="400" fill="#42596c">Distill executable</text>
+<text x="105" y="580" text-anchor="middle" font-size="14" font-weight="400" fill="#42596c">regression tests</text>
+<rect x="194" y="427" width="162" height="169" rx="10" fill="#fbe9df"/>
+<text x="275" y="448" text-anchor="middle" font-size="12" font-weight="700" fill="#a64824">LOOP 2</text>
+<text x="275" y="468" text-anchor="middle" font-size="15" font-weight="700" fill="#a64824">Calibrate simulation</text>
+<text x="275" y="490" text-anchor="middle" font-size="14" font-weight="400" fill="#42596c">Geometry and contact</text>
+<text x="275" y="506" text-anchor="middle" font-size="14" font-weight="400" fill="#42596c">dynamics</text>
+<text x="275" y="527" text-anchor="middle" font-size="14" font-weight="400" fill="#42596c">Sensors, tracking</text>
+<text x="275" y="543" text-anchor="middle" font-size="14" font-weight="400" fill="#42596c">and latency</text>
+<text x="275" y="564" text-anchor="middle" font-size="14" font-weight="400" fill="#42596c">Agent failures and</text>
+<text x="275" y="580" text-anchor="middle" font-size="14" font-weight="400" fill="#42596c">task evaluation</text>
+<path d="M24 505H10V178H32" fill="none" stroke="#006d68" stroke-width="2" stroke-linejoin="round" marker-end="url(#a006d68)"/>
+<path d="M356 505H370V178H348" fill="none" stroke="#a64824" stroke-width="2" stroke-linejoin="round" marker-end="url(#aa64824)"/>
+<g transform="translate(27 336) rotate(-90)">
+<text x="0" y="0" text-anchor="middle" font-size="14" font-weight="600" fill="#006d68">Next revision</text>
+</g><g transform="translate(353 336) rotate(90)">
+<text x="0" y="0" text-anchor="middle" font-size="14" font-weight="600" fill="#a64824">Sharper model</text>
+</g>
+</g></svg>

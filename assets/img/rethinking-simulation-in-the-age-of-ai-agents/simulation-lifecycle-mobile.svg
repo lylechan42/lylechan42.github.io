@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 882" width="380" height="882" role="img">
+<title>Simulation across training, development, and inference time on shared physical experimentation infrastructure</title>
+<defs>
+<marker id="a254862" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" refX="8" refY="4" orient="auto-start-reverse"><path d="M0 0 8 4 0 8Z" fill="#254862"/></marker>
+<marker id="a006d68" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" refX="8" refY="4" orient="auto-start-reverse"><path d="M0 0 8 4 0 8Z" fill="#006d68"/></marker>
+<marker id="aa64824" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" refX="8" refY="4" orient="auto-start-reverse"><path d="M0 0 8 4 0 8Z" fill="#a64824"/></marker>
+</defs>
+<g font-family="Inter, Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="380" height="882" rx="12" fill="#f7fafb"/>
+<text x="16" y="22" text-anchor="start" font-size="12" font-weight="700" fill="#254862">OFFLINE · HUMAN-DRIVEN</text>
+<rect x="44" y="34" width="322" height="136" rx="10" fill="#e7edf2"/>
+<text x="205" y="54" text-anchor="middle" font-size="12" font-weight="700" fill="#254862">MODEL TRAINERS</text>
+<text x="205" y="77" text-anchor="middle" font-size="19" font-weight="700" fill="#254862">Training time</text>
+<text x="205" y="96" text-anchor="middle" font-size="15" font-weight="600" fill="#172f41">Learn general priors</text>
+<path d="M68 106H342" stroke="#254862" stroke-opacity=".25"/>
+<text x="205" y="123" text-anchor="middle" font-size="14.5" font-weight="400" fill="#42596c">Large-scale RL &amp; synthetic data</text>
+<text x="205" y="142" text-anchor="middle" font-size="14.5" font-weight="400" fill="#42596c">Scale &amp; environment diversity</text>
+<text x="205" y="161" text-anchor="middle" font-size="14.5" font-weight="400" fill="#42596c">Compressed into base weights</text>
+<path d="M18 102H42" fill="none" stroke="#254862" stroke-width="2" stroke-linejoin="round" marker-end="url(#a254862)" marker-start="url(#a254862)"/>
+<rect x="44" y="181" width="322" height="136" rx="10" fill="#dcf1ed"/>
+<text x="205" y="201" text-anchor="middle" font-size="12" font-weight="700" fill="#006d68">DEVELOPMENT AGENTS</text>
+<text x="205" y="224" text-anchor="middle" font-size="19" font-weight="700" fill="#006d68">Development time</text>
+<text x="205" y="243" text-anchor="middle" font-size="15" font-weight="600" fill="#172f41">Engineer &amp; verify systems</text>
+<path d="M68 253H342" stroke="#006d68" stroke-opacity=".25"/>
+<text x="205" y="270" text-anchor="middle" font-size="14.5" font-weight="400" fill="#42596c">Autonomous debug sandboxes</text>
+<text x="205" y="289" text-anchor="middle" font-size="14.5" font-weight="400" fill="#42596c">Co-design &amp; regression gates</text>
+<text x="205" y="308" text-anchor="middle" font-size="14.5" font-weight="400" fill="#42596c">Long-tail task automation</text>
+<path d="M18 249H42" fill="none" stroke="#006d68" stroke-width="2" stroke-linejoin="round" marker-end="url(#a006d68)" marker-start="url(#a006d68)"/>
+<rect x="44" y="328" width="322" height="136" rx="10" fill="#fbe9df"/>
+<text x="205" y="348" text-anchor="middle" font-size="12" font-weight="700" fill="#a64824">RUNTIME AGENTS</text>
+<text x="205" y="371" text-anchor="middle" font-size="19" font-weight="700" fill="#a64824">Inference time</text>
+<text x="205" y="390" text-anchor="middle" font-size="15" font-weight="600" fill="#172f41">Reason before acting</text>
+<path d="M68 400H342" stroke="#a64824" stroke-opacity=".25"/>
+<text x="205" y="417" text-anchor="middle" font-size="14.5" font-weight="400" fill="#42596c">On-demand local scene setup</text>
+<text x="205" y="436" text-anchor="middle" font-size="14.5" font-weight="400" fill="#42596c">Rehearse unfamiliar maneuvers</text>
+<text x="205" y="455" text-anchor="middle" font-size="14.5" font-weight="400" fill="#42596c">Check risky contacts live</text>
+<path d="M18 396H42" fill="none" stroke="#a64824" stroke-width="2" stroke-linejoin="round" marker-end="url(#aa64824)" marker-start="url(#aa64824)"/>
+<path d="M18 102V503" stroke="#254862" stroke-width="1.8" fill="none"/>
+<path d="M18 486V506" fill="none" stroke="#254862" stroke-width="2" stroke-linejoin="round" marker-end="url(#a254862)"/>
+<text x="364" y="489" text-anchor="end" font-size="12" font-weight="700" fill="#a64824">ON DEMAND · AGENT-DRIVEN</text>
+<rect x="8" y="508" width="364" height="207" rx="10" fill="#dcf1ed"/>
+<text x="190" y="534" text-anchor="middle" font-size="17" font-weight="700" fill="#006d68">Shared physical experimentation</text>
+<text x="190" y="554" text-anchor="middle" font-size="17" font-weight="700" fill="#006d68">infrastructure</text>
+<rect x="16" y="566" width="170" height="65" rx="7" fill="#f7fafb"/>
+<text x="101" y="587" text-anchor="middle" font-size="14.5" font-weight="700" fill="#172f41">Parallel execution</text>
+<text x="101" y="606" text-anchor="middle" font-size="14" font-weight="400" fill="#42596c">Compute scale</text>
+<text x="101" y="622" text-anchor="middle" font-size="14" font-weight="400" fill="#42596c">and branching</text>
+<rect x="194" y="566" width="170" height="65" rx="7" fill="#f7fafb"/>
+<text x="279" y="587" text-anchor="middle" font-size="14.5" font-weight="700" fill="#172f41">World variation</text>
+<text x="279" y="606" text-anchor="middle" font-size="14" font-weight="400" fill="#42596c">Rooms, objects</text>
+<text x="279" y="622" text-anchor="middle" font-size="14" font-weight="400" fill="#42596c">and assets</text>
+<rect x="16" y="638" width="170" height="65" rx="7" fill="#f7fafb"/>
+<text x="101" y="659" text-anchor="middle" font-size="14.5" font-weight="700" fill="#172f41">Full-stack calibration</text>
+<text x="101" y="678" text-anchor="middle" font-size="14" font-weight="400" fill="#42596c">Physics, sensors</text>
+<text x="101" y="694" text-anchor="middle" font-size="14" font-weight="400" fill="#42596c">and latency</text>
+<rect x="194" y="638" width="170" height="65" rx="7" fill="#f7fafb"/>
+<text x="279" y="659" text-anchor="middle" font-size="14.5" font-weight="700" fill="#172f41">Verified knowledge</text>
+<text x="279" y="678" text-anchor="middle" font-size="14" font-weight="400" fill="#42596c">Failure tests</text>
+<text x="279" y="694" text-anchor="middle" font-size="14" font-weight="400" fill="#42596c">and invariants</text>
+<path d="M171 715V781" fill="none" stroke="#006d68" stroke-width="2" stroke-linejoin="round" marker-end="url(#a006d68)"/>
+<path d="M209 783V717" fill="none" stroke="#a64824" stroke-width="2" stroke-linejoin="round" marker-end="url(#aa64824)"/>
+<text x="90" y="744" text-anchor="middle" font-size="14" font-weight="600" fill="#006d68">Verified systems</text>
+<text x="90" y="764" text-anchor="middle" font-size="14" font-weight="600" fill="#006d68">and targeted probes</text>
+<text x="291" y="744" text-anchor="middle" font-size="14" font-weight="600" fill="#a64824">Real failures and</text>
+<text x="291" y="764" text-anchor="middle" font-size="14" font-weight="600" fill="#a64824">physical evidence</text>
+<rect x="8" y="784" width="364" height="84" rx="10" fill="#e7edf2"/>
+<text x="190" y="811" text-anchor="middle" font-size="18" font-weight="700" fill="#172f41">Real-world hardware</text>
+<text x="190" y="834" text-anchor="middle" font-size="15" font-weight="400" fill="#42596c">Grounds calibration, resolves physical</text>
+<text x="190" y="854" text-anchor="middle" font-size="15" font-weight="400" fill="#42596c">uncertainty, and validates deployment gains</text>
+</g></svg>
